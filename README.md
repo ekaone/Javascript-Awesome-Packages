@@ -51,6 +51,8 @@
 
 ### :dvd: Bundler
 
+- [`BloodKit` - Blood→Wasm release toolkit: CLI + GitHub Action packaging Blood code as WebAssembly npm modules with TS bindings, ABI checks, CI release validation (MIT)](https://github.com/z99wE/BloodKit)
+
 - [`Turbo` - Turbo is an incremental bundler and build system](https://turbo.build/)
 - [`Parcel` - Blazing fast, zero configuration web application bundler](https://parceljs.org/)
 - [`Rollup` - Rollup is a module bundler for JavaScript](https://rollupjs.org/guide/en/)
